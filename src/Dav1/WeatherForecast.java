@@ -1,3 +1,5 @@
+package Dav1;
+
 public class WeatherForecast {
 
     private String cityName;
